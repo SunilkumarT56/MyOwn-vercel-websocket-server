@@ -1,0 +1,26 @@
+{
+  "name": "myown-vercel-websocket-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SunilkumarT56/MyOwn-vercel-websocket-server.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/SunilkumarT56/MyOwn-vercel-websocket-server/issues"
+  },
+  "homepage": "https://github.com/SunilkumarT56/MyOwn-vercel-websocket-server#readme",
+  "dependencies": {
+    "ioredis": "^5.8.2",
+    "socket.io": "^4.8.1",
+    "socketio": "^1.0.0"
+  }
+}
